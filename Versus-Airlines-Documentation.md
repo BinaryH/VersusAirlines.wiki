@@ -4,6 +4,9 @@
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 local coreGui = game:GetService("CoreGui")
+local rs = game:GetService("ReplicatedStorage")
+local ws = game:GetService("Workspace")
+local vr = game:GetService("VirtualUser")
 
 -- Prevent player from idling out
 player.Idled:Connect(function()
