@@ -1,5 +1,3 @@
-# Versus Airlines Documentation
-
 ## Script Template
 ### Below is a basic script template that demonstrates how to initialize the Versus library:
 ```lua
