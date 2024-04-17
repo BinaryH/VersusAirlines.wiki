@@ -1,5 +1,6 @@
 ## Script Template
 ### Below is a basic script template that demonstrates how to initialize the Versus library:
+
 ```lua
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
@@ -25,4 +26,10 @@ UIHandler:Setup({
     LoadingScreen = false,
     Supported = {} -- Leave blank to be implemented in the versus loader.
 })
+```
+
+Create a category named "Farm"
+Returns: A folder that can be opened/closed in the UI
+```lua
+UIHandler:CreateCategory("Farm")
 ```
