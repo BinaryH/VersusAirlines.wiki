@@ -27,13 +27,13 @@ UIHandler:Setup({
 })
 ```
 
-### Category's are folders within the UI, they can open & close all the files within the category.
+## Category's are folders within the UI, they can open & close all the files within the category.
 ```lua
 local CategoryName = UIHandler:CreateCategory("Category Name Here")
 ```
 
 
-### Sections are like files within folders but they hold Buttons, Toggles, Dropdowns, Sliders instead of code.
+## Sections are like files within folders but they hold Buttons, Toggles, Dropdowns, Sliders instead of code.
 ```lua
 local SectionName = CategoryName:CreateSection("Category Name Here")
 ```
