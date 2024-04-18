@@ -18,7 +18,7 @@ end)
 -- Load the Versus library
 local UIHandler = loadstring(game:HttpGet("https://versusairlines.top/scripts/Library.lua"))()
 
--- Initialize Versus with desired settings
+-- Setup
 UIHandler:Setup({
     Location = coreGui, -- It's recommended just to keep this as coreGui But it's up to you
     SaveFile = "Nothing", -- This will be changed when put into the loader, But it's the name of the file which the saves for that game get saved in.
