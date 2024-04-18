@@ -34,5 +34,5 @@ local CategoryName = UIHandler:CreateCategory("Category Name Here")
 
 Sections are like files within folders but they hold Buttons, Toggles, Dropdowns, Sliders instead of code.
 ```lua
-CategoryName:CreateSection("Category Name Here")
+local SectionName = CategoryName:CreateSection("Category Name Here")
 ```
