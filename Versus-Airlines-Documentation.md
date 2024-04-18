@@ -44,24 +44,28 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 ```lua
 SectionName:CreateButton({
     Name = "This is a button", -- Give this a name and it'll show up as that name.
-    Description = "", -- Currently there isn't any descriptions so this is useless.
     Callback = function()
         print("Hello World")
     end,
 })
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
 ```
 
 ## Toggles Only need a Name and callback, everything else is completely up to you.
 ```lua
 _G.Toggle = SectionName:CreateToggle({
     Name = "This is a button",
-    Description = "",
-    DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
-    Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
     Callback = function(val)
         print("Hello :D", val)
     end,
 })
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
+Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
+DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
 ```
 Example for using _G.Toggle:
 ```lua
@@ -78,15 +82,17 @@ end)
 ```lua
 _G.Slider = SectionName:CreateSlider({
     Name = "This is a button",
-    Description = "",
     MinValue = 0, -- The smallest value a slider can go down to
     MaxValue = 100, -- the max value a slider can go up to
-    DefaultValue = 50, -- Even tho it says DefaultValue, this will change.
-    Discriminator = "",
     Callback = function(val)
         -- could print out val which would be the number the slider is at.
     end,
 })
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
+Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the slider and use that as the Discriminator.
+DefaultValue = 50, -- Even tho it says DefaultValue, this will change when it's toggled on / off
 ```
 
 Example for using _G.Slider:
@@ -102,15 +108,17 @@ end)
 ```lua
 _G.Dropdown = SectionName:CreateDropdown({
     Name = "This is a button",
-    Description = "",
-    MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
-    Options = {"Option 1", "Option 2", "Option 3"},	-- instead of {"None"} have a function to get mobs or eggs
-    Selected = {"Option 1"}, -- What options are pre-selected
-    Discriminator = "",
+    Options = {"Option 1", "Option 2", "Option 3"},
     Callback = function(option)
         print(option[1]) -- will print whatever is selected.
     end,
 })
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
+Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
+MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
+Selected = {"Option 1"}, -- What options are pre-selected
 ```
 
 ## SetNewValue is a function you can use to change the value of something
