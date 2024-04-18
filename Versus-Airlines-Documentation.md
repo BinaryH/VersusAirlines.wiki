@@ -39,7 +39,7 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 
 
 # Buttons, Toggles, Dropdowns, Sliders
-### Buttons are just buttons, You click them and then they callback your code.
+## Buttons are just buttons, You click them and then they callback your code.
 ```lua
 SectionName:CreateButton({
     Name = "This is a button", -- Give this a name and it'll show up as that name.
@@ -50,7 +50,7 @@ SectionName:CreateButton({
 })
 ```
 
-### Toggles Only need a Name and callback, everything else is completely up to you.
+## Toggles Only need a Name and callback, everything else is completely up to you.
 ```lua
 _G.Toggle = SectionName:CreateToggle({
     Name = "This is a button",
@@ -73,7 +73,7 @@ task.spawn(function() -- makes a new task function
 end)
 ```
 
-### Just Like Toggles, Sliders Only need a Name and callback, everything else is completely up to you.
+## Just Like Toggles, Sliders Only need a Name and callback, everything else is completely up to you.
 ```lua
 _G.Slider = SectionName:CreateSlider({
     Name = "This is a button",
