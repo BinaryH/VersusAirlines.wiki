@@ -154,7 +154,7 @@ end
 
 -- Task for auto-tasking
 handleRepetitiveTask(_G.Toggle, 10, function()
-    print("Hello :D", _G.Toggle.DefaultValue)
+    print("Hello :D")
 end)
 
 
