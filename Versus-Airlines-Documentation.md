@@ -66,9 +66,8 @@ _G.Toggle = SectionName:CreateToggle({
 Description = "", -- Currently there isn't any descriptions so this is useless.
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
 DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
-```
-Example for using _G.Toggle:
-```lua
+
+-- Example for using _G.Toggle:
 task.spawn(function() -- makes a new task function
     while task.wait(5) do -- task.waits 5 seconds every time before checking if _G.Toggle.DefaultValue = true then prints a print message
         if _G.Toggle.DefaultValue then
@@ -78,7 +77,7 @@ task.spawn(function() -- makes a new task function
 end)
 ```
 
-## Just Like Toggles, Sliders Only need a Name and callback, everything else is completely up to you.
+## Slider
 ```lua
 _G.Slider = SectionName:CreateSlider({
     Name = "This is a button",
@@ -93,10 +92,8 @@ _G.Slider = SectionName:CreateSlider({
 Description = "", -- Currently there isn't any descriptions so this is useless.
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the slider and use that as the Discriminator.
 DefaultValue = 50, -- Even tho it says DefaultValue, this will change when it's toggled on / off
-```
 
-Example for using _G.Slider:
-```lua
+-- Example for using _G.Slider:
 task.spawn(function()
     while task.wait(5) do
         print(_G.Slider.DefaultValue) -- could print out 50 or 69 or 32, etc
