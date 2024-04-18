@@ -36,7 +36,7 @@ local CategoryName = UIHandler:CreateCategory("Category Name Here")
 ```lua
 local SectionName = CategoryName:CreateSection("Category Name Here")
 ```
-``
+
 
 # Buttons, Toggles, Dropdowns, Sliders
 ```lua
