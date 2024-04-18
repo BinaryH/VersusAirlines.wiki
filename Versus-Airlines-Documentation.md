@@ -1,6 +1,4 @@
-## Script Template
-
-Below is a basic script template that demonstrates how to initialize the Versus library:
+# Below is a basic script template that demonstrates how to initialize the Versus library:
 ```lua
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
