@@ -48,3 +48,25 @@ SectionName:CreateButton({
     end,
 })
 ```
+
+### Toggles Only need a Name and callback, everything else is completely up to you.
+```lua
+_G.Toggle = SectionName:CreateToggle({
+    Name = "This is a button",
+    Description = "", -- Currently there isn't any descriptions so this is useless.
+    DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
+    Callback = function()
+        print("Hello World")
+    end,
+})
+```
+Example for using _G.Toggle:
+```lua
+task.spawn(function()
+    while task.wait(5) do
+        if _G.Toggle.DefaultValue == true then
+            print("Toggle is toggling and raring to go!")
+        end
+    end
+end)
+```
