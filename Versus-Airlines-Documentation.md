@@ -104,8 +104,8 @@ _G.Dropdown = SectionName:CreateDropdown({
     Name = "This is a button",
     Description = "",
     MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
-    Options = {"None", "Bimby"},	-- instead of {"None"} have a function to get mobs or eggs
-    Selected = {"None"}, -- What options are pre-selected
+    Options = {"Option 1", "Option 2", "Option 3"},	-- instead of {"None"} have a function to get mobs or eggs
+    Selected = {"Option 1"}, -- What options are pre-selected
     Discriminator = "",
     Callback = function(option)
         print(option[1]) -- will print whatever is selected.
@@ -117,5 +117,5 @@ _G.Dropdown = SectionName:CreateDropdown({
 ```lua
 _G.Toggle:SetNewValue(true) -- sets the toggle's value to true
 _G.Slider:SetNewValue(69) -- sets the slider to 69
-_G.Dropdown:SetNewValue({"Bimby"}) -- Changes what is selected
+_G.Dropdown:SetNewValue({"Option 2"}) -- Changes what is selected
 ```
