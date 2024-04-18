@@ -86,6 +86,7 @@ _G.Slider = SectionName:CreateSlider({
         -- could print out val which would be the number the slider is at.
     end,
 })
+```
 
 Example for using _G.Slider:
 ```lua
