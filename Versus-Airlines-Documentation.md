@@ -156,6 +156,4 @@ end
 handleRepetitiveTask(_G.Toggle, 10, function()
     print("Hello :D")
 end)
-
-
 ```
