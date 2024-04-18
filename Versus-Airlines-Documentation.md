@@ -119,3 +119,8 @@ _G.Toggle:SetNewValue(true) -- sets the toggle's value to true
 _G.Slider:SetNewValue(69) -- sets the slider to 69
 _G.Dropdown:SetNewValue({"Option 2"}) -- Changes what is selected
 ```
+
+## If you want to auto load your last save, put this at the bottom of your script.
+```lua
+UIHandler:LoadConfiguration()
+```
