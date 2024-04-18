@@ -21,9 +21,9 @@ local UIHandler = loadstring(game:HttpGet("https://versusairlines.top/scripts/te
 
 -- Initialize Versus with desired settings
 UIHandler:Setup({
-    Location = coreGui,
-    SaveFile = "Nothing",
-    LoadingScreen = false,
+    Location = coreGui, -- It's recommended just to keep this as coreGui But it's up to you
+    SaveFile = "Nothing", -- This will be changed when put into the loader, But it's the name of the file which the saves for that game get saved in.
+    LoadingScreen = false, -- If you want to disable the LoadingScreen for whatever reason...
     Supported = {} -- Leave blank to be implemented in the versus loader.
 })
 ```
