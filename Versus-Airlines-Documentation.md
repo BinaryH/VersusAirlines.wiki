@@ -1,4 +1,5 @@
-### Below is a basic script template that demonstrates how to initialize the Versus library:
+## Introduction
+The Versus library is designed to simplify the creation of user interfaces (UI) in Lua-based games on the Roblox platform. It provides a set of functions for easily creating and managing UI elements such as buttons, toggles, sliders, and dropdowns.
 ```lua
 local player = game.Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
@@ -112,7 +113,7 @@ _G.Dropdown = SectionName:CreateDropdown({
 })
 ```
 
-# SetNewValue is a function you can use to change the value of something
+## SetNewValue is a function you can use to change the value of something
 ```lua
 _G.Toggle:SetNewValue(true) -- sets the toggle's value to true
 _G.Slider:SetNewValue(69) -- sets the slider to 69
