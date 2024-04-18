@@ -53,7 +53,7 @@ SectionName:CreateButton({
 Description = "", -- Currently there isn't any descriptions so this is useless.
 ```
 
-## Toggles Only need a Name and callback, everything else is completely up to you.
+## Toggle
 ```lua
 _G.Toggle = SectionName:CreateToggle({
     Name = "This is a button",
