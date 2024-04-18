@@ -25,7 +25,6 @@ UIHandler:Setup({
     Supported = {} -- Leave blank to be implemented in the versus loader.
 })
 ```
-\n
 
 ### Category's are folders within the UI, they can open & close all the files within the category.
 ```lua
