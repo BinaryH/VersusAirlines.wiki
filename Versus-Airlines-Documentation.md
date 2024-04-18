@@ -59,7 +59,7 @@ _G.Toggle = SectionName:CreateToggle({
     DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
     Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
     Callback = function(val)
-        print("This toggle is active?: "..tostring(val))
+        print("Hello :D", val)
     end,
 })
 ```
@@ -123,4 +123,34 @@ _G.Dropdown:SetNewValue({"Option 2"}) -- Changes what is selected
 ## If you want to auto load your last save, put this at the bottom of your script.
 ```lua
 UIHandler:LoadConfiguration()
+```
+
+## When i'm doing a Script I like to do this for toggles:
+```lua
+-- Define handleError function
+local function handleError(success, errorMessage)
+    if not success then
+        warn("Error occurred:", errorMessage)
+    end
+    return success
+end
+
+-- Function to handle repetitive tasks
+local function handleRepetitiveTask(toggle, wait, action)
+    task.spawn(function()
+        while task.wait(wait) do
+            if toggle.DefaultValue then
+                local success, errorInfo = pcall(action)
+                handleError(success, errorInfo)
+            end
+        end
+    end)
+end
+
+-- Task for auto-tasking
+handleRepetitiveTask(_G.Toggle, 10, function()
+    print("Hello :D", _G.Toggle.DefaultValue)
+end)
+
+
 ```
