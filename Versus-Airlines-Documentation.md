@@ -42,7 +42,8 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 ### Buttons are just buttons, You click them and then they callback your code.
 ```lua
 SectionName:CreateButton({
-    Name = "This is a button",
+    Name = "This is a button", -- Give this a name and it'll show up as that name.
+    Description = "", -- Currently there isn't any descriptions so this is useless.
     Callback = function()
         print("Hello World")
     end,
@@ -53,8 +54,9 @@ SectionName:CreateButton({
 ```lua
 _G.Toggle = SectionName:CreateToggle({
     Name = "This is a button",
-    Description = "", -- Currently there isn't any descriptions so this is useless.
+    Description = "",
     DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
+    Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
     Callback = function()
         print("Hello World")
     end,
@@ -62,9 +64,9 @@ _G.Toggle = SectionName:CreateToggle({
 ```
 Example for using _G.Toggle:
 ```lua
-task.spawn(function()
-    while task.wait(5) do
-        if _G.Toggle.DefaultValue == true then
+task.spawn(function() -- makes a new task function
+    while task.wait(5) do -- task.waits 5 seconds every time before checking if _G.Toggle.DefaultValue = true then prints a print message
+        if _G.Toggle.DefaultValue then
             print("Toggle is toggling and raring to go!")
         end
     end
