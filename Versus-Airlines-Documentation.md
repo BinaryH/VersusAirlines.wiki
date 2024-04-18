@@ -39,8 +39,8 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 ```
 
 
-# Buttons, Toggles, Dropdowns, Sliders
-## Buttons are just buttons, You click them and then they callback your code.
+# Button, Toggle, Dropdown. Multi-Dropdown, Slider.
+## Button
 ```lua
 SectionName:CreateButton({
     Name = "This is a button", -- Give this a name and it'll show up as that name.
