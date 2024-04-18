@@ -17,7 +17,7 @@ player.Idled:Connect(function()
 end)
 
 -- Load the Versus library
-local UIHandler = loadstring(game:HttpGet("https://versusairlines.top/scripts/test.lua"))()
+local UIHandler = loadstring(game:HttpGet("https://versusairlines.top/scripts/Library.lua"))()
 
 -- Initialize Versus with desired settings
 UIHandler:Setup({
