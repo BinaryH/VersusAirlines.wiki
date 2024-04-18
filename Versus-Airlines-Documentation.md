@@ -99,15 +99,22 @@ end)
 
 ## Dropdown
 ```lua
-_G.dropdown = SectionName:CreateDropdown({
+_G.Dropdown = SectionName:CreateDropdown({
     Name = "This is a button",
     Description = "",
     MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
-    Options = {"None"},	-- instead of {"None"} have a function to get mobs or eggs
+    Options = {"None", "Bimby"},	-- instead of {"None"} have a function to get mobs or eggs
     Selected = {"None"}, -- What options are pre-selected
     Discriminator = "",
     Callback = function(option)
         print(option[1]) -- will print whatever is selected.
     end,
 })
+```
+
+# SetNewValue is a function you can use to change the value of something
+```lua
+_G.Toggle:SetNewValue(true) -- sets the toggle's value to true
+_G.Slider:SetNewValue(69) -- sets the slider to 69
+_G.Dropdown:SetNewValue({"Bimby"}) -- Changes what is selected
 ```
