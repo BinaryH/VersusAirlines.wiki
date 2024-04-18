@@ -81,7 +81,7 @@ _G.Slider = SectionName:CreateSlider({
     MinValue = 0, -- The smallest value a slider can go down to
     MaxValue = 100, -- the max value a slider can go up to
     DefaultValue = 50, -- Even tho it says DefaultValue, this will change.
-    Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
+    Discriminator = "",
     Callback = function(val)
         -- could print out val which would be the number the slider is at.
     end,
@@ -95,4 +95,19 @@ task.spawn(function()
         print(_G.Slider.DefaultValue) -- could print out 50 or 69 or 32, etc
     end
 end)
+```
+
+## Dropdown
+```lua
+_G.dropdown = SectionName:CreateDropdown({
+    Name = "This is a button",
+    Description = "",
+    MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
+    Options = {"None"},	-- instead of {"None"} have a function to get mobs or eggs
+    Selected = {"None"}, -- What options are pre-selected
+    Discriminator = "",
+    Callback = function(option)
+        print(option[1]) -- will print whatever is selected.
+    end,
+})
 ```
