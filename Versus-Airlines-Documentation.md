@@ -39,6 +39,12 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 
 
 # Buttons, Toggles, Dropdowns, Sliders
+### Buttons are just buttons, You click them and then they callback your code.
 ```lua
-local SectionName = CategoryName:CreateSection("Category Name Here")
+SectionName:CreateButton({
+    Name = "This is a button",
+    Callback = function()
+        print("Hello World")
+    end,
+})
 ```
