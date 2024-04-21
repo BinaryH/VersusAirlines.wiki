@@ -50,7 +50,7 @@ SectionName:CreateButton({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
+Description = "",
 ```
 
 ## Label
@@ -60,7 +60,7 @@ _G.Label = SectionName:CreateLabel({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
+Description = "",
 ```
 
 ## Input
@@ -73,7 +73,7 @@ _G.Input = SectionName:CreateInput({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
+Description = "",
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
 DefaultValue = "", -- What is the default input that is shown.
 ```
@@ -88,7 +88,7 @@ _G.Toggle = SectionName:CreateToggle({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
+Description = "",
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
 DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
 
@@ -114,7 +114,6 @@ _G.Slider = SectionName:CreateSlider({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the slider and use that as the Discriminator.
 DefaultValue = 50, -- Even tho it says DefaultValue, this will change when it's toggled on / off
 
@@ -137,20 +136,27 @@ _G.Dropdown = SectionName:CreateDropdown({
 })
 
 -- Optionals:
-Description = "", -- Currently there isn't any descriptions so this is useless.
+Description = "",
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
 MultiDropdown = false, -- if false then the user can only select 1 option rather than infinite
 Selected = {"Option 1"}, -- What options are pre-selected
 ```
 
-## SetNewValue & ChangeText is a function you can use to change the value of something
+## SetNewValue & ChangeOptions is a function you can use to change the value of something
 ```lua
 _G.Toggle:SetNewValue(true) -- sets the toggle's value to true
 _G.Slider:SetNewValue(69) -- sets the slider to 69
 _G.Dropdown:SetNewValue({"Option 2"}) -- Changes what is selected
 _G.Input:SetNewValue("Hello") -- Changes the input text to "Hello"
 
+_G.Dropdown:ChangeOptions({"Option 4", "Option 5", "Option 6"}) -- Changes all the dropdown's options to this
+```
+
+## Extra label functions
+```lua
 _G.Label:ChangeText("Hello You ;)") -- Changes the label's text to "Hello You ;)"
+
+_G.Label:ChangeDescription("Wooow") -- Changes the label's text to "Hello You ;)"
 ```
 
 ## If you want to auto load your last save, put this at the bottom of your script.
