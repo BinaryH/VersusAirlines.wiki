@@ -39,7 +39,7 @@ local SectionName = CategoryName:CreateSection("Category Name Here")
 ```
 
 
-# Button, Toggle, Dropdown. Multi-Dropdown, Slider.
+# Button, Labels, Inputs, Toggle, Dropdown. Multi-Dropdown, Slider.
 ## Button
 ```lua
 SectionName:CreateButton({
@@ -51,6 +51,31 @@ SectionName:CreateButton({
 
 -- Optionals:
 Description = "", -- Currently there isn't any descriptions so this is useless.
+```
+
+## Label
+```lua
+_G.Label = SectionName:CreateLabel({
+    Name = "I'm a label."
+})
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
+```
+
+## Input
+```lua
+_G.Input = SectionName:CreateInput({
+    Name = "I do input stuff", -- Give this a name and it'll show up as that name.
+    Callback = function(output)
+        print(output)
+    end,
+})
+
+-- Optionals:
+Description = "", -- Currently there isn't any descriptions so this is useless.
+Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
+DefaultValue = "", -- What is the default input that is shown.
 ```
 
 ## Toggle
@@ -118,11 +143,14 @@ MultiDropdown = false, -- if false then the user can only select 1 option rather
 Selected = {"Option 1"}, -- What options are pre-selected
 ```
 
-## SetNewValue is a function you can use to change the value of something
+## SetNewValue & ChangeText is a function you can use to change the value of something
 ```lua
 _G.Toggle:SetNewValue(true) -- sets the toggle's value to true
 _G.Slider:SetNewValue(69) -- sets the slider to 69
 _G.Dropdown:SetNewValue({"Option 2"}) -- Changes what is selected
+_G.Input:SetNewValue("Hello") -- Changes the input text to "Hello"
+
+_G.Label:ChangeText("Hello You ;)") -- Changes the label's text to "Hello You ;)"
 ```
 
 ## If you want to auto load your last save, put this at the bottom of your script.
