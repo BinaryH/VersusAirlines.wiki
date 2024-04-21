@@ -154,9 +154,9 @@ _G.Dropdown:ChangeOptions({"Option 4", "Option 5", "Option 6"}) -- Changes all t
 
 ## Extra label functions
 ```lua
-_G.Label:ChangeText("Hello You ;)") -- Changes the label's text to "Hello You ;)"
+_G.Label:ChangeText("Hello You ;)") -- Changes the label's title
 
-_G.Label:ChangeDescription("Wooow") -- Changes the label's text to "Hello You ;)"
+_G.Label:ChangeDescription("Wooow") -- Changes the label's description
 ```
 
 ## If you want to auto load your last save, put this at the bottom of your script.
