@@ -164,6 +164,15 @@ _G.Label:ChangeDescription("Wooow") -- Changes the label's description
 UIHandler:LoadConfiguration()
 ```
 
+## If you want to create a keybind then use this (users can also change the key in the keybinds page + it saves.):
+```lua
+-- This function also returns the correct key if it's already created.
+
+local key = UIHandler:CreateKeybind("Keybind Name", "F") -- make sure the key is always a capital letter.
+
+print(key) -- this would print Enum.KeyCode.F
+```
+
 ## When i'm doing a Script I like to do this for toggles:
 ```lua
 -- Define handleError function
