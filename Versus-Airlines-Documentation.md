@@ -105,7 +105,7 @@ end)
 ## Slider
 ```lua
 _G.Slider = SectionName:CreateSlider({
-    Name = "This is a button",
+    Name = "This is a Slider",
     MinValue = 0, -- The smallest value a slider can go down to
     MaxValue = 100, -- the max value a slider can go up to
     Callback = function(val)
@@ -128,7 +128,7 @@ end)
 ## Dropdown
 ```lua
 _G.Dropdown = SectionName:CreateDropdown({
-    Name = "This is a button",
+    Name = "This is a Dropdown",
     Options = {"Option 1", "Option 2", "Option 3"},
     Callback = function(option)
         print(option[1]) -- will print whatever is selected.
