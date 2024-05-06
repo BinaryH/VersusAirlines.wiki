@@ -81,7 +81,7 @@ DefaultValue = "", -- What is the default input that is shown.
 ## Toggle
 ```lua
 _G.Toggle = SectionName:CreateToggle({
-    Name = "This is a button",
+    Name = "This is a toggle",
     Callback = function(val)
         print("Hello :D", val)
     end,
