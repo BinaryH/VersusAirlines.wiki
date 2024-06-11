@@ -91,6 +91,7 @@ _G.Toggle = SectionName:CreateToggle({
 Description = "",
 Discriminator = "", -- doesn't matter what you put as this, as the library will encode the name of the toggle and use that as the Discriminator.
 DefaultValue = false, -- Even tho it says DefaultValue, this will change when it's toggled on / off
+Continuous = true, -- Why would you put a while loop in the toggle when you can just use this :D
 
 -- Example for using _G.Toggle:
 task.spawn(function() -- makes a new task function
@@ -152,6 +153,16 @@ _G.Input:SetNewValue("Hello") -- Changes the input text to "Hello"
 _G.Dropdown:ChangeOptions({"Option 4", "Option 5", "Option 6"}) -- Changes all the dropdown's options to this
 ```
 
+## Color Picker For Toggles Only
+```lua
+_G.Toggle:CreateColorPicker({
+   Color = Color3.fromRGB(167, 255, 99), -- Default Color
+   Callback = function(clr)
+       print(clr)
+   end,   
+})
+```
+
 ## Extra label functions
 ```lua
 _G.Label:ChangeText("Hello You ;)") -- Changes the label's title
@@ -159,7 +170,23 @@ _G.Label:ChangeText("Hello You ;)") -- Changes the label's title
 _G.Label:ChangeDescription("Wooow") -- Changes the label's description
 ```
 
+## Want a function to detect when the kill-switch has been executed?
+## (The kill switch executes when the user destroy's the UI.)
+## ps: the kill switch calls all the toggles with the value of false.
+```lua
+local function amIKilled(killed)
+        -- killed will return true when it's killed.
+	if killed then
+                -- Put your code here :P
+		print("I've been Killed AAAAAAHHHHHHHHHHHHHHHH")
+	end
+end
+
+UIHandler:IsKilled(amIKilled)
+```
+
 ## If you want to auto load your last save, put this at the bottom of your script.
+## if you don't, then a message at the bottom left of the screen will popup to remind you, that saving is not enabled.
 ```lua
 UIHandler:LoadConfiguration()
 ```
