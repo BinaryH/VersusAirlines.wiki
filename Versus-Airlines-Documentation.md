@@ -35,6 +35,8 @@ local CategoryName = UIHandler:CreateCategory("Category Name Here")
 
 ## Sections are like files within folders but they hold Buttons, Toggles, Sliders, Dropdowns instead of code.
 ```lua
+-- For custom icons, use these keywords in your title: "Egg", "Farm", "Collect", "Rebirth"
+
 local SectionName = CategoryName:CreateSection("Section Name Here")
 ```
 
